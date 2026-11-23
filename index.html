@@ -3,969 +3,756 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ousseina Assoumane — Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<title>Ousseina Assoumane Saley — Développeuse Full Stack &amp; Mobile (Laravel, React, React Native)</title>
+<meta name="description" content="Ingénieure logiciel basée à Niamey : applications web et mobiles avec Laravel, Symfony, React, Angular, React Native et FastAPI. Disponible en freelance et en télétravail.">
+<meta name="author" content="Ousseina Assoumane Saley">
+<meta name="theme-color" content="#0b0d12">
+<link rel="canonical" href="https://osseina.github.io/">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<!-- Open Graph (LinkedIn, WhatsApp, Facebook) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Ousseina Assoumane Saley">
+<meta property="og:url" content="https://osseina.github.io/">
+<meta property="og:title" content="Ousseina Assoumane Saley — Développeuse Full Stack &amp; Mobile">
+<meta property="og:description" content="Ingénieure logiciel : applications web et mobiles avec Laravel, Symfony, React, Angular, React Native et FastAPI. Disponible en freelance et en télétravail.">
+<meta property="og:image" content="https://osseina.github.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ousseina Assoumane Saley, développeuse Full Stack et Mobile">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ousseina Assoumane Saley — Développeuse Full Stack &amp; Mobile">
+<meta name="twitter:description" content="Applications web et mobiles avec Laravel, Symfony, React, Angular, React Native et FastAPI.">
+<meta name="twitter:image" content="https://osseina.github.io/og-image.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ousseina Assoumane Saley",
+  "jobTitle": "Développeuse Full Stack & Mobile",
+  "url": "https://osseina.github.io/",
+  "email": "mailto:assoumanesaleyo@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Niamey", "addressCountry": "NE" },
+  "sameAs": [
+    "https://www.linkedin.com/in/ousseina-assoumane-saley-273b36247",
+    "https://github.com/Osseina"
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
 <style>
-:root {
-  --bg:       #080e1a;
-  --bg2:      #0c1525;
-  --card:     #0f1d30;
-  --card2:    #132038;
-  --gold:     #c9a84c;
-  --gold-lt:  #e8c97a;
-  --gold-dim: rgba(201,168,76,0.18);
-  --gold-bdr: rgba(201,168,76,0.25);
-  --blue:     #1a3a6e;
-  --blue-lt:  #2a5298;
-  --text:     #eef2f7;
-  --muted:    #7a90aa;
-  --white:    #ffffff;
+:root{
+  --bg:#0b0d12;
+  --surface:#12151d;
+  --surface-2:#181c26;
+  --border:rgba(255,255,255,.08);
+  --border-strong:rgba(255,255,255,.16);
+  --text:#f1f3f7;
+  --muted:#a6afbf;
+  --accent:#e6b85c;
+  --accent-soft:rgba(230,184,92,.12);
+  --accent-ink:#14110a;
+  --display:'Space Grotesk',system-ui,sans-serif;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --radius:16px;
+  --radius-sm:10px;
+  --gutter:20px;
+  --nav-h:64px;
+  --ease:cubic-bezier(.16,1,.3,1);
 }
 
 *{margin:0;padding:0;box-sizing:border-box;}
-html{scroll-behavior:smooth;}
-body{
-  font-family:'Outfit',sans-serif;
-  background:var(--bg);
-  color:var(--text);
-  overflow-x:hidden;
-}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px);-webkit-text-size-adjust:100%;}
+body{font-family:var(--sans);font-size:16px;line-height:1.65;background:var(--bg);color:var(--text);overflow-x:hidden;}
+img{max-width:100%;display:block;}
+a{color:inherit;}
+strong{color:var(--text);font-weight:600;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
 
-/* Noise overlay */
-body::after{
-  content:'';
-  position:fixed;inset:0;
-  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
-  pointer-events:none;z-index:999;opacity:.5;
+.skip-link{
+  position:absolute;left:var(--gutter);top:-100px;z-index:300;
+  background:var(--accent);color:var(--accent-ink);padding:10px 16px;border-radius:8px;
+  font-weight:600;text-decoration:none;
 }
+.skip-link:focus{top:12px;}
 
 /* NAV */
-nav{
+.site-header{
   position:fixed;top:0;left:0;right:0;z-index:100;
-  padding:20px 70px;
-  display:flex;justify-content:space-between;align-items:center;
-  background:rgba(8,14,26,0.88);
-  backdrop-filter:blur(24px);
-  border-bottom:1px solid var(--gold-bdr);
+  background:rgba(11,13,18,.82);
+  backdrop-filter:saturate(140%) blur(14px);
+  border-bottom:1px solid var(--border);
 }
-.nav-logo{
-  font-family:'Cormorant Garamond',serif;
-  font-size:22px;font-weight:700;
-  color:var(--gold-lt);
-  letter-spacing:1px;
+.nav{
+  height:var(--nav-h);padding:0 var(--gutter);
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+  max-width:1200px;margin:0 auto;
 }
-.nav-logo span{color:var(--muted);font-weight:400;font-size:15px;}
-.nav-links{display:flex;gap:40px;list-style:none;}
+.nav-logo{font-family:var(--display);font-size:18px;font-weight:700;letter-spacing:-.01em;text-decoration:none;}
+.nav-logo span{color:var(--accent);}
+.nav-toggle{
+  background:var(--surface);border:1px solid var(--border-strong);color:var(--text);border-radius:999px;
+  font:500 14px var(--sans);padding:8px 16px;min-height:44px;cursor:pointer;
+}
+.nav-menu{
+  display:none;
+  position:absolute;top:var(--nav-h);left:0;right:0;
+  background:var(--bg);border-bottom:1px solid var(--border);
+  padding:8px var(--gutter) 20px;
+}
+.nav-menu.open{display:block;}
+.nav-links{list-style:none;}
 .nav-links a{
-  font-size:13px;font-weight:500;
-  color:var(--muted);text-decoration:none;
-  letter-spacing:.5px;
-  transition:color .2s;
-  position:relative;
+  display:block;padding:13px 0;
+  font-size:16px;font-weight:500;color:var(--text);text-decoration:none;
+  border-bottom:1px solid var(--border);
 }
-.nav-links a::after{
-  content:'';position:absolute;bottom:-4px;left:0;
-  width:0;height:1px;background:var(--gold);
-  transition:width .3s;
+.nav-links a:hover{color:var(--accent);}
+.nav-menu .btn{margin-top:16px;width:100%;}
+
+/* BUTTONS */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:48px;padding:12px 24px;border-radius:999px;
+  font:600 15px var(--sans);text-decoration:none;text-align:center;
+  border:1px solid transparent;cursor:pointer;
+  transition:transform .25s var(--ease),background .2s,border-color .2s,color .2s;
 }
-.nav-links a:hover{color:var(--gold-lt);}
-.nav-links a:hover::after{width:100%;}
+.btn:active{transform:scale(.98);}
+.btn-primary{background:var(--accent);color:var(--accent-ink);}
+.btn-primary:hover{background:#f0c875;transform:translateY(-2px);}
+.btn-secondary{background:var(--surface);color:var(--text);border-color:var(--border-strong);}
+.btn-secondary:hover{border-color:var(--accent);color:var(--accent);}
+.btn-row{display:flex;flex-direction:column;gap:12px;}
 
 /* HERO */
-.hero{
-  min-height:100vh;
-  display:flex;align-items:center;
-  padding:120px 70px 80px;
-  position:relative;
-  overflow:hidden;
-}
-
-/* Background radial glow */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--border);}
 .hero::before{
-  content:'';
-  position:absolute;top:-100px;right:-150px;
-  width:700px;height:700px;
-  background:radial-gradient(circle, rgba(26,58,110,0.45) 0%, transparent 70%);
-  pointer-events:none;
+  content:'';position:absolute;inset:0;
+  background-image:
+    linear-gradient(var(--border) 1px,transparent 1px),
+    linear-gradient(90deg,var(--border) 1px,transparent 1px);
+  background-size:56px 56px;
+  mask-image:radial-gradient(ellipse 80% 70% at 70% 30%,#000 10%,transparent 75%);
+  -webkit-mask-image:radial-gradient(ellipse 80% 70% at 70% 30%,#000 10%,transparent 75%);
+  opacity:.55;pointer-events:none;
 }
 .hero::after{
-  content:'';
-  position:absolute;bottom:-200px;left:-100px;
-  width:500px;height:500px;
-  background:radial-gradient(circle, rgba(201,168,76,0.07) 0%, transparent 70%);
+  content:'';position:absolute;top:-180px;right:-160px;width:560px;height:560px;
+  background:radial-gradient(circle,rgba(230,184,92,.14),transparent 65%);
   pointer-events:none;
 }
-
-.hero-left{flex:1;max-width:640px;position:relative;z-index:1;}
-
-.hero-eyebrow{
-  display:flex;align-items:center;gap:14px;
-  margin-bottom:24px;
-  opacity:0;animation:fadeUp .8s .2s forwards;
+.hero-inner{
+  position:relative;z-index:1;
+  max-width:1200px;margin:0 auto;
+  padding:calc(var(--nav-h) + 56px) var(--gutter) 64px;
+  display:grid;gap:44px;
 }
-.eyebrow-line{width:40px;height:1px;background:var(--gold);}
-.eyebrow-text{
-  font-size:12px;font-weight:600;
-  color:var(--gold);letter-spacing:3px;text-transform:uppercase;
+.status{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:6px 14px 6px 10px;border:1px solid var(--border-strong);border-radius:999px;
+  background:var(--surface);font-size:14px;font-weight:500;color:var(--text);margin-bottom:24px;
 }
-
+.status-dot{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.15);}
 .hero-name{
-  font-family:'Cormorant Garamond',serif;
-  font-size:clamp(54px,7vw,86px);
-  font-weight:700;line-height:.95;
-  margin-bottom:10px;
-  opacity:0;animation:fadeUp .8s .4s forwards;
+  font-family:var(--display);font-weight:700;
+  font-size:clamp(42px,10vw,84px);line-height:1;letter-spacing:-.035em;
+  margin-bottom:20px;
 }
-.hero-name .line1{color:var(--text);}
-.hero-name .line2{
-  color:transparent;
-  -webkit-text-stroke:1px var(--gold);
-}
+.hero-name span{display:block;}
+.hero-name .accent{color:var(--accent);}
+.hero-role{font-family:var(--display);font-size:clamp(19px,2.6vw,24px);font-weight:500;color:var(--text);margin-bottom:16px;letter-spacing:-.01em;}
+.hero-desc{font-size:17px;color:var(--muted);max-width:580px;margin-bottom:32px;}
 
-.hero-role{
-  font-size:15px;font-weight:500;
-  color:var(--gold-lt);
-  letter-spacing:.5px;
-  margin-bottom:28px;
-  opacity:0;animation:fadeUp .8s .55s forwards;
+.facts{
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  padding:6px 22px;
+  display:grid;grid-template-columns:1fr 1fr;column-gap:20px;
 }
+.fact{padding:16px 0;border-bottom:1px solid var(--border);}
+.fact:nth-last-child(-n+2){border-bottom:0;}
+.fact dt{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px;}
+.fact dd{font-family:var(--display);font-size:18px;font-weight:600;line-height:1.3;}
+.fact .hl{color:var(--accent);}
 
-.hero-desc{
-  font-size:15px;font-weight:300;
-  color:var(--muted);line-height:1.9;
-  max-width:500px;margin-bottom:44px;
-  opacity:0;animation:fadeUp .8s .7s forwards;
+/* SECTIONS */
+.section{max-width:1200px;margin:0 auto;padding:72px var(--gutter);}
+.sec-head{margin-bottom:36px;}
+.sec-kicker{
+  display:block;font-size:13px;font-weight:600;color:var(--accent);
+  letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px;
 }
+.sec-title{font-family:var(--display);font-size:clamp(32px,6vw,48px);font-weight:700;line-height:1.05;letter-spacing:-.03em;}
+.sec-intro{font-size:17px;color:var(--muted);max-width:620px;margin-top:14px;}
 
-.hero-btns{
-  display:flex;gap:16px;
-  opacity:0;animation:fadeUp .8s .85s forwards;
-}
-.btn-gold{
-  padding:14px 32px;
-  background:linear-gradient(135deg,var(--gold),#a07830);
-  color:#080e1a;
-  font-size:13px;font-weight:600;
-  letter-spacing:.5px;text-decoration:none;
-  border:none;cursor:pointer;
-  transition:transform .2s,box-shadow .2s;
-  display:inline-flex;align-items:center;gap:8px;
-}
-.btn-gold:hover{
-  transform:translateY(-2px);
-  box-shadow:0 10px 30px rgba(201,168,76,.35);
-}
-.btn-ghost{
-  padding:14px 32px;
-  background:transparent;
-  color:var(--gold);
-  font-size:13px;font-weight:500;
-  letter-spacing:.5px;text-decoration:none;
-  border:1px solid var(--gold-bdr);
-  cursor:pointer;
-  transition:border-color .2s,background .2s;
-  display:inline-flex;align-items:center;gap:8px;
-}
-.btn-ghost:hover{background:var(--gold-dim);border-color:var(--gold);}
-
-/* Hero right — stats card */
-.hero-right{
-  position:absolute;right:70px;top:50%;
-  transform:translateY(-50%);
-  opacity:0;animation:fadeUp .8s 1s forwards;
-  z-index:1;
-}
-.stats-card{
-  background:var(--card);
-  border:1px solid var(--gold-bdr);
-  padding:32px;width:250px;
-}
-.stats-card::before{
-  content:'';display:block;
-  width:40px;height:2px;
-  background:linear-gradient(90deg,var(--gold),transparent);
-  margin-bottom:24px;
-}
-.stat-row{
-  padding:14px 0;
-  border-bottom:1px solid rgba(255,255,255,0.05);
-}
-.stat-row:last-child{border-bottom:none;}
-.stat-label{
-  font-size:10px;font-weight:600;
-  color:var(--muted);letter-spacing:2px;text-transform:uppercase;
-  margin-bottom:4px;
-}
-.stat-value{
-  font-family:'Cormorant Garamond',serif;
-  font-size:18px;font-weight:700;color:var(--text);
-}
-.stat-value .highlight{color:var(--gold-lt);}
-
-/* CV NAV BUTTON */
-.btn-cv-nav{
-  padding:9px 20px;
-  background:linear-gradient(135deg,var(--gold),#a07830);
-  color:#080e1a;
-  font-size:12px;font-weight:600;letter-spacing:.5px;
-  text-decoration:none;
-  transition:transform .2s,box-shadow .2s;
-  white-space:nowrap;
-}
-.btn-cv-nav:hover{
-  transform:translateY(-1px);
-  box-shadow:0 6px 20px rgba(201,168,76,.35);
-}
-
-/* PROJECTS */
-.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
-.proj-card{
-  background:var(--card);
-  border:1px solid rgba(255,255,255,0.05);
-  border-top:2px solid var(--gold);
-  padding:28px 24px;
+.grid{display:grid;gap:16px;}
+.card{
+  background:var(--surface);
+  border:1px solid var(--border);border-radius:var(--radius);
+  padding:26px 22px;
   display:flex;flex-direction:column;
-  transition:transform .3s,box-shadow .3s;
+  transition:transform .35s var(--ease),border-color .25s,background .25s;
 }
-.proj-card:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(0,0,0,.4);}
-.proj-badge{
-  display:inline-flex;align-items:center;gap:6px;
-  font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;
-  padding:4px 12px;margin-bottom:16px;width:fit-content;
+.card:hover{transform:translateY(-4px);border-color:var(--border-strong);background:var(--surface-2);}
+.card h3{font-family:var(--display);font-size:24px;font-weight:600;line-height:1.2;letter-spacing:-.02em;margin-bottom:10px;}
+.card p{font-size:15px;color:var(--muted);}
+.label{
+  display:inline-block;width:fit-content;
+  font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+  padding:5px 12px;margin-bottom:16px;border-radius:999px;
+  color:var(--accent);background:var(--accent-soft);
 }
-.badge-saas{background:rgba(201,168,76,.12);color:var(--gold);border:1px solid var(--gold-bdr);}
-.badge-freelance{background:rgba(42,82,152,.25);color:#7aa4e0;border:1px solid rgba(42,82,152,.4);}
-.badge-team{background:rgba(50,180,120,.1);color:#5ecfa0;border:1px solid rgba(50,180,120,.25);}
-.proj-name{
-  font-family:'Cormorant Garamond',serif;
-  font-size:22px;font-weight:700;color:var(--text);margin-bottom:10px;
-}
-.proj-desc{font-size:13px;font-weight:300;color:var(--muted);line-height:1.8;flex:1;margin-bottom:20px;}
-.proj-tech{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px;}
-.proj-tech span{
-  font-size:10px;font-weight:600;letter-spacing:1px;
-  padding:3px 10px;
-  background:rgba(255,255,255,0.04);
-  border:1px solid rgba(255,255,255,0.08);
-  color:var(--muted);
-}
-.proj-features{list-style:none;border-top:1px solid rgba(255,255,255,0.05);padding-top:14px;}
-.proj-features li{
-  font-size:12px;font-weight:300;color:var(--muted);
-  padding:3px 0;display:flex;gap:8px;
-}
-.proj-features li::before{content:'·';color:var(--gold);}
-
-/* Divider */
-.divider{
-  width:100%;height:1px;
-  background:linear-gradient(90deg,transparent,var(--gold-bdr),transparent);
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:auto;padding-top:20px;}
+.tags li{
+  font-size:13px;font-weight:500;padding:4px 12px;border-radius:999px;
+  background:rgba(255,255,255,.05);border:1px solid var(--border);color:var(--text);
 }
 
-/* SECTION WRAPPER */
-.section-wrap{
-  max-width:1100px;margin:0 auto;
-  padding:90px 70px;
-}
+/* SERVICES */
+.service{padding:30px 26px;}
+.service .num{font-family:var(--display);font-size:14px;font-weight:600;color:var(--accent);margin-bottom:22px;}
+.service .btn{margin-top:26px;align-self:flex-start;}
+.points{list-style:none;margin-top:16px;}
+.points li{font-size:15px;color:var(--muted);padding:9px 0;border-top:1px solid var(--border);}
+.points li:first-child{border-top:0;}
+.platforms{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px;}
 
-.sec-head{
-  display:flex;align-items:center;gap:20px;
-  margin-bottom:56px;
+/* PROJECTS (bento) */
+.project{padding:0;overflow:hidden;}
+.project-body{padding:24px 22px 24px;display:flex;flex-direction:column;flex:1;}
+.project-shot{
+  aspect-ratio:16/9;overflow:hidden;
+  border-bottom:1px solid var(--border);background:var(--surface-2);
 }
-.sec-num{
-  font-family:'Cormorant Garamond',serif;
-  font-size:13px;color:var(--gold);
-  letter-spacing:3px;
+.project-shot img{width:100%;height:100%;object-fit:cover;object-position:top left;transition:transform .6s var(--ease);}
+.project:hover .project-shot img{transform:scale(1.03);}
+.project-link{
+  margin-top:18px;align-self:flex-start;
+  font-size:15px;font-weight:600;color:var(--accent);
+  text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;
 }
-.sec-title{
-  font-family:'Cormorant Garamond',serif;
-  font-size:40px;font-weight:700;
-  color:var(--text);
-}
-.sec-rule{flex:1;height:1px;background:var(--gold-bdr);}
-
-/* SKILLS */
-.skills-grid{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
-}
-.sk-card{
-  background:var(--card);
-  border:1px solid rgba(255,255,255,0.05);
-  border-top:2px solid var(--gold);
-  padding:28px 24px;
-  transition:transform .3s,border-color .3s;
-}
-.sk-card:hover{transform:translateY(-4px);}
-.sk-cat{
-  font-size:10px;font-weight:600;
-  color:var(--gold);letter-spacing:2.5px;text-transform:uppercase;
-  margin-bottom:18px;
-}
-.sk-tags{display:flex;flex-wrap:wrap;gap:8px;}
-.tag{
-  font-size:12px;font-weight:500;
-  padding:5px 14px;
-  background:rgba(255,255,255,0.04);
-  border:1px solid rgba(255,255,255,0.08);
-  color:var(--text);
-  transition:background .2s,border-color .2s;
-}
-.tag:hover{background:var(--gold-dim);border-color:var(--gold-bdr);}
-
-/* LANGUAGES */
-.lang-strip{
-  display:flex;gap:12px;margin-top:36px;
-}
-.lang-pill{
-  flex:1;background:var(--card);
-  border:1px solid rgba(255,255,255,0.06);
-  padding:18px 20px;
-  display:flex;align-items:center;gap:14px;
-  transition:border-color .3s;
-}
-.lang-pill:hover{border-color:var(--gold-bdr);}
-.lang-emoji{font-size:26px;}
-.lang-info{}
-.lang-name{font-size:15px;font-weight:600;color:var(--text);}
-.lang-lvl{font-size:11px;color:var(--gold);font-weight:500;margin-top:2px;}
+.project-link:hover{text-decoration-thickness:2px;}
+.card .project-note{font-size:13px;margin-top:6px;}
+.project-cta{justify-content:center;background:linear-gradient(160deg,var(--accent-soft),var(--surface) 60%);border-color:rgba(230,184,92,.3);}
+.project-cta .btn{margin-top:22px;align-self:flex-start;}
 
 /* EXPERIENCE */
-.timeline{position:relative;padding-left:2px;}
-.tl-item{
-  position:relative;
-  padding:0 0 52px 36px;
-  border-left:1px solid var(--gold-bdr);
-}
-.tl-item:last-child{border-left:1px solid transparent;}
-.tl-item::before{
-  content:'';
-  position:absolute;left:-5px;top:8px;
-  width:10px;height:10px;
-  background:var(--gold);
-  border-radius:50%;
-  box-shadow:0 0 14px rgba(201,168,76,.6);
-}
-.tl-head{
-  display:flex;justify-content:space-between;align-items:flex-start;
-  margin-bottom:6px;flex-wrap:wrap;gap:10px;
-}
-.tl-role{
-  font-family:'Cormorant Garamond',serif;
-  font-size:24px;font-weight:700;color:var(--text);
-}
-.tl-date{
-  font-size:11px;font-weight:600;
-  color:var(--gold);
-  background:var(--gold-dim);
-  border:1px solid var(--gold-bdr);
-  padding:4px 14px;white-space:nowrap;
-}
-.tl-company{
-  font-size:13px;font-weight:500;
-  color:var(--blue-lt);margin-bottom:18px;
-  letter-spacing:.3px;
-}
-.tl-tasks{list-style:none;}
-.tl-tasks li{
-  font-size:14px;font-weight:300;
-  color:var(--muted);line-height:1.85;
-  padding:3px 0;
-  display:flex;gap:10px;
-}
-.tl-tasks li::before{
-  content:'—';color:var(--gold);
-  flex-shrink:0;margin-top:1px;
-  font-size:12px;
-}
+.timeline{list-style:none;display:grid;gap:16px;}
+.tl-item{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:26px 22px;}
+.tl-meta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:12px;}
+.tl-date{font-size:13px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:4px 12px;border-radius:999px;}
+.tl-note{font-size:14px;color:var(--muted);}
+.tl-role{font-family:var(--display);font-size:22px;font-weight:600;line-height:1.25;letter-spacing:-.015em;margin-bottom:4px;}
+.tl-company{font-size:15px;font-weight:500;color:var(--text);opacity:.85;}
+.tl-tasks{list-style:none;margin-top:16px;}
+.tl-tasks li{font-size:15px;color:var(--muted);padding:6px 0 6px 20px;position:relative;}
+.tl-tasks li::before{content:'';position:absolute;left:0;top:17px;width:8px;height:8px;border-radius:50%;border:1.5px solid var(--accent);}
 
-/* ACHIEVEMENTS */
-.ach-grid{
-  display:grid;grid-template-columns:repeat(3,1fr);
-  gap:14px;margin-top:28px;
-}
-.ach-card{
-  background:linear-gradient(145deg,var(--card),var(--card2));
-  border:1px solid rgba(255,255,255,0.05);
-  border-bottom:2px solid var(--gold);
-  padding:24px;
-  transition:transform .3s;
-}
-.ach-card:hover{transform:translateY(-4px);}
-.ach-name{
-  font-family:'Cormorant Garamond',serif;
-  font-size:18px;font-weight:700;
-  color:var(--gold-lt);margin-bottom:10px;
-}
-.ach-text{
-  font-size:13px;font-weight:300;
-  color:var(--muted);line-height:1.75;
-}
-.ach-kpi{
-  font-family:'Cormorant Garamond',serif;
-  font-size:34px;font-weight:700;
-  color:var(--gold);margin-top:14px;
-}
-.ach-kpi-lbl{
-  font-size:10px;font-weight:600;
-  color:var(--muted);letter-spacing:1.5px;text-transform:uppercase;
-}
+/* SKILLS */
+.sk-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px;}
+.sk-card h3{font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px;}
+.sk-card .tags{padding-top:0;}
+.sub-title{font-family:var(--display);font-size:24px;font-weight:600;letter-spacing:-.02em;margin:48px 0 16px;}
+.langs{display:grid;grid-template-columns:1fr 1fr;gap:12px;list-style:none;}
+.langs li{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:16px 18px;}
+.lang-name{display:block;font-family:var(--display);font-size:17px;font-weight:600;}
+.lang-lvl{display:block;font-size:14px;color:var(--muted);}
 
 /* EDUCATION */
-.edu-list{display:flex;flex-direction:column;gap:14px;}
-.edu-card{
-  background:var(--card);
-  border:1px solid rgba(255,255,255,0.05);
-  padding:22px 28px;
-  display:flex;justify-content:space-between;align-items:center;
-  transition:border-color .3s;
-}
-.edu-card:hover{border-color:var(--gold-bdr);}
-.edu-deg{
-  font-family:'Cormorant Garamond',serif;
-  font-size:19px;font-weight:700;color:var(--text);
-  margin-bottom:4px;
-}
-.edu-school{font-size:12px;font-weight:400;color:var(--muted);}
-.edu-yr{
-  font-size:12px;font-weight:600;color:var(--gold);
-  border:1px solid var(--gold-bdr);
-  padding:6px 16px;white-space:nowrap;
-}
+.edu-list{list-style:none;display:grid;gap:12px;}
+.edu-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 22px;display:flex;flex-direction:column;gap:10px;}
+.edu-deg{font-family:var(--display);font-size:20px;font-weight:600;line-height:1.3;letter-spacing:-.01em;}
+.edu-school{font-size:15px;color:var(--muted);}
+.edu-yr{font-size:14px;font-weight:600;color:var(--accent);}
 
 /* CONTACT */
-.contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;}
-.contact-intro{
-  font-size:15px;font-weight:300;
-  color:var(--muted);line-height:1.9;margin-bottom:36px;
+.contact-panel{
+  background:var(--surface);border:1px solid var(--border);border-radius:24px;
+  padding:32px 22px;display:grid;gap:36px;position:relative;overflow:hidden;
 }
-.contact-intro strong{color:var(--text);}
-.clinks{display:flex;flex-direction:column;gap:12px;}
+.contact-panel::before{
+  content:'';position:absolute;bottom:-200px;left:-120px;width:480px;height:480px;
+  background:radial-gradient(circle,rgba(230,184,92,.12),transparent 65%);pointer-events:none;
+}
+.contact-panel > *{position:relative;}
+.contact-title{font-family:var(--display);font-size:clamp(28px,5vw,40px);font-weight:700;line-height:1.1;letter-spacing:-.03em;margin-bottom:14px;}
+.contact-intro{font-size:17px;color:var(--muted);margin-bottom:28px;max-width:480px;}
+.clinks{list-style:none;display:grid;gap:10px;}
 .clink{
-  display:flex;align-items:center;gap:16px;
-  padding:16px 20px;
-  background:var(--card);
-  border:1px solid rgba(255,255,255,0.05);
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+  padding:14px 18px;min-height:56px;border-radius:var(--radius-sm);
+  background:var(--bg);border:1px solid var(--border);
   text-decoration:none;color:var(--text);
-  font-size:13px;font-weight:400;
   transition:border-color .2s,color .2s;
 }
-.clink:hover{border-color:var(--gold-bdr);color:var(--gold-lt);}
-.clink-icon{
-  width:38px;height:38px;
-  background:var(--gold-dim);
-  border:1px solid var(--gold-bdr);
-  display:flex;align-items:center;justify-content:center;
-  font-size:16px;flex-shrink:0;
-  color:var(--gold);
-}
-
-/* Quote card */
-.quote-card{
-  background:var(--card);
-  border:1px solid var(--gold-bdr);
-  border-left:3px solid var(--gold);
-  padding:36px;
-}
-.quote-text{
-  font-family:'Cormorant Garamond',serif;
-  font-size:22px;font-weight:600;
-  color:var(--text);line-height:1.5;
-  font-style:italic;margin-bottom:24px;
-}
-.quote-author{
-  font-size:12px;font-weight:600;
-  color:var(--gold);letter-spacing:2px;text-transform:uppercase;
-}
-.quote-sub{
-  font-size:12px;color:var(--muted);margin-top:4px;
-}
-.open-badge{
-  display:inline-flex;align-items:center;gap:8px;
-  margin-top:24px;
-  padding:10px 20px;
-  background:var(--gold-dim);
-  border:1px solid var(--gold-bdr);
-  font-size:12px;font-weight:600;
-  color:var(--gold);letter-spacing:1px;
-}
-.open-dot{
-  width:7px;height:7px;
-  background:var(--gold);border-radius:50%;
-  animation:pulse 1.5s infinite;
-}
-@keyframes pulse{
-  0%,100%{opacity:1;transform:scale(1);}
-  50%{opacity:.4;transform:scale(.7);}
-}
+.clink:hover{border-color:var(--accent);}
+.clink-label{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;flex-shrink:0;}
+.clink-value{font-size:15px;font-weight:500;text-align:right;overflow-wrap:anywhere;}
+.avail{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;}
+.avail dt{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;}
+.avail dd{font-size:15px;color:var(--text);}
 
 /* FOOTER */
 footer{
-  border-top:1px solid var(--gold-bdr);
-  padding:28px 70px;
-  display:flex;justify-content:space-between;align-items:center;
+  max-width:1200px;margin:0 auto;padding:28px var(--gutter) 36px;
+  display:flex;flex-direction:column;gap:8px;align-items:center;text-align:center;
+  font-size:14px;color:var(--muted);
 }
-.ft-text{
-  font-size:12px;color:var(--muted);
-}
-.ft-text span{color:var(--gold);}
-.ft-logo{
-  font-family:'Cormorant Garamond',serif;
-  font-size:20px;font-weight:700;color:var(--gold-lt);
+footer a{color:var(--text);}
+footer a:hover{color:var(--accent);}
+
+/* REVEAL (only when JS is available) */
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .7s var(--ease);}
+.js .reveal.visible{opacity:1;transform:none;}
+
+/* >= 640px */
+@media(min-width:640px){
+  :root{--gutter:32px;}
+  .btn-row{flex-direction:row;flex-wrap:wrap;}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .bento .span-2{grid-column:span 2;}
+  .langs{grid-template-columns:repeat(4,1fr);}
+  .edu-card{flex-direction:row;justify-content:space-between;align-items:center;gap:24px;}
+  .edu-yr{white-space:nowrap;}
+  .contact-panel{padding:44px 40px;}
 }
 
-/* Scroll bar */
-.scroll-bar{
-  position:fixed;top:0;left:0;height:2px;
-  background:linear-gradient(90deg,var(--gold),var(--gold-lt));
-  z-index:200;transition:width .1s;
-  box-shadow:0 0 8px rgba(201,168,76,.5);
+/* >= 960px */
+@media(min-width:960px){
+  :root{--gutter:48px;--nav-h:72px;}
+  .nav-toggle{display:none;}
+  .nav-menu,.nav-menu.open{
+    display:flex;align-items:center;gap:28px;
+    position:static;background:none;border:0;padding:0;
+  }
+  .nav-links{display:flex;gap:26px;}
+  .nav-links a{padding:6px 0;border:0;font-size:15px;color:var(--muted);}
+  .nav-links a:hover{color:var(--text);}
+  .nav-menu .btn{margin-top:0;width:auto;min-height:40px;padding:8px 18px;font-size:14px;}
+  .hero-inner{
+    min-height:88vh;align-items:center;
+    grid-template-columns:1fr 300px;gap:64px;
+    padding-top:calc(var(--nav-h) + 48px);
+  }
+  .facts{grid-template-columns:1fr;}
+  .fact:nth-last-child(2){border-bottom:1px solid var(--border);}
+  .section{padding:104px var(--gutter);}
+  .sec-head{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:40px;margin-bottom:48px;}
+  .sec-intro{margin-top:0;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .project.span-2{flex-direction:row;}
+  .project.span-2 .project-shot{flex:1.35;aspect-ratio:auto;min-height:320px;border-bottom:0;border-right:1px solid var(--border);}
+  .project.span-2 .project-body{flex:1;padding:30px 28px;}
+  .tl-item{display:grid;grid-template-columns:260px 1fr;gap:32px;padding:32px;}
+  .tl-item .tl-meta{flex-direction:column;align-items:flex-start;margin:0;}
+  .contact-panel{grid-template-columns:1.1fr 1fr;gap:56px;padding:56px;}
+  footer{flex-direction:row;justify-content:space-between;}
 }
 
-/* Animations */
-@keyframes fadeUp{
-  from{opacity:0;transform:translateY(22px);}
-  to{opacity:1;transform:translateY(0);}
-}
-.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease;}
-.reveal.visible{opacity:1;transform:none;}
-
-/* Responsive */
-@media(max-width:900px){
-  nav{padding:16px 24px;}
-  .nav-links{display:none;}
-  .btn-cv-nav{display:none;}
-  .hero{padding:100px 24px 60px;}
-  .hero-right{display:none;}
-  .section-wrap{padding:60px 24px;}
-  .skills-grid{grid-template-columns:1fr;}
-  .proj-grid{grid-template-columns:1fr;}
-  .ach-grid{grid-template-columns:1fr;}
-  .contact-wrap{grid-template-columns:1fr;gap:32px;}
-  footer{padding:24px;flex-direction:column;gap:12px;text-align:center;}
-  .lang-strip{flex-direction:column;}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{transition:none !important;animation:none !important;}
+  .js .reveal{opacity:1;transform:none;}
 }
 </style>
 </head>
 <body>
 
-<div class="scroll-bar" id="sb"></div>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 
-<!-- NAV -->
-<nav>
-  <div class="nav-logo">Ousseina <span>Assoumane</span></div>
-  <ul class="nav-links">
-    <li><a href="#competences">Compétences</a></li>
-    <li><a href="#experience">Expérience</a></li>
-    <li><a href="#projets">Projets</a></li>
-    <li><a href="#formation">Formation</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <a href="cv_ousseina_-_EN1.pdf" download class="btn-cv-nav">⬇ Télécharger CV</a>
-</nav>
+<header class="site-header">
+  <nav class="nav" aria-label="Navigation principale">
+    <a href="#top" class="nav-logo" aria-label="Ousseina Assoumane Saley, retour en haut de page">Ousseina<span>.</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <div class="nav-menu" id="menu">
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#experience">Expérience</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="cv_ousseina_fr.pdf" download class="btn btn-primary">Télécharger mon CV</a>
+    </div>
+  </nav>
+</header>
+
+<main id="contenu">
 
 <!-- HERO -->
-<section class="hero">
-  <div class="hero-left">
-    <div class="hero-eyebrow">
-      <div class="eyebrow-line"></div>
-      <div class="eyebrow-text">Développeur Full Stack</div>
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="hero-inner">
+    <div>
+      <p class="status"><span class="status-dot" aria-hidden="true"></span>Disponible pour de nouvelles missions</p>
+      <h1 class="hero-name" id="hero-title">
+        <span>Ousseina</span>
+        <span class="accent">Assoumane Saley</span>
+      </h1>
+      <p class="hero-role">Ingénieure logiciel · Développeuse Full Stack &amp; Mobile</p>
+      <p class="hero-desc">
+        Près de trois ans d'expérience dans la conception et le développement d'applications web
+        et mobiles de bout en bout, avec Laravel, Symfony, React, Angular, React Native et FastAPI.
+        Disponible pour des missions freelance et des postes en télétravail, avec un projet
+        d'installation au <strong>Canada</strong>.
+      </p>
+      <div class="btn-row">
+        <a href="#contact" class="btn btn-primary">Me contacter</a>
+        <a href="cv_ousseina_fr.pdf" download class="btn btn-secondary">Télécharger mon CV (PDF)</a>
+      </div>
     </div>
-    <h1 class="hero-name">
-      <div class="line1">Ousseina</div>
-      <div class="line2">Assoumane</div>
-    </h1>
-    <div class="hero-role">Full Stack & Mobile Developer · Laravel / React / React Native</div>
-    <p class="hero-desc">
-      Développeur bilingue (Français / Anglais) passionné par la création de solutions digitales 
-      performantes et l'automatisation des processus métiers. 
-      Fort de 3+ ans d'expérience, je recherche des opportunités au <strong style="color:var(--text)">Canada</strong>.
-    </p>
-    <div class="hero-btns">
-      <a href="#contact" class="btn-gold">→ Me contacter</a>
-      <a href="cv_ousseina_-_EN1.pdf" download class="btn-ghost">⬇ Télécharger CV</a>
+
+    <dl class="facts" aria-label="En bref">
+      <div class="fact"><dt>Localisation</dt><dd>Niamey, Niger (UTC+1)</dd></div>
+      <div class="fact"><dt>Modalités</dt><dd>Freelance, télétravail, CDI</dd></div>
+      <div class="fact"><dt>Stack principal</dt><dd>Laravel · React · React Native</dd></div>
+      <div class="fact"><dt>Objectif</dt><dd>Poste au <span class="hl">Canada</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services" aria-labelledby="services-title">
+  <div class="sec-head reveal">
+    <div>
+      <span class="sec-kicker">Services</span>
+      <h2 class="sec-title" id="services-title">Ce que je peux faire pour vous</h2>
     </div>
+    <p class="sec-intro">Je propose mes services en freelance, à distance, pour des particuliers et des entreprises.</p>
   </div>
 
-  <div class="hero-right">
-    <div class="stats-card">
-      <div class="stat-row">
-        <div class="stat-label">Statut</div>
-        <div class="stat-value"><span class="highlight">Disponible</span></div>
+  <div class="grid grid-2">
+    <article class="card service reveal">
+      <p class="num" aria-hidden="true">01</p>
+      <h3>Correction de bugs</h3>
+      <p>Diagnostic et correction de bugs sur une application existante : erreurs, plantages, problèmes d'affichage ou d'intégration d'API.</p>
+      <ul class="points">
+        <li>Applications mobiles React Native / Expo</li>
+        <li>Applications web Laravel / PHP</li>
+        <li>Sites WordPress</li>
+      </ul>
+      <a href="mailto:assoumanesaleyo@gmail.com?subject=Correction%20de%20bugs" class="btn btn-secondary">Me décrire le bug à corriger</a>
+    </article>
+
+    <article class="card service reveal">
+      <p class="num" aria-hidden="true">02</p>
+      <h3>Application web ou mobile sur mesure</h3>
+      <p>Conception et développement d'une application adaptée à votre activité, de l'analyse du besoin à la mise en ligne.</p>
+      <ul class="points">
+        <li>Backend et API REST : Laravel, Symfony, FastAPI</li>
+        <li>Interface web : React, Angular</li>
+        <li>Application mobile : React Native / Expo</li>
+      </ul>
+      <a href="mailto:assoumanesaleyo@gmail.com?subject=Projet%20d%27application" class="btn btn-secondary">Discuter de votre projet</a>
+    </article>
+  </div>
+
+  <!-- TODO: ajouter les liens Upwork et Fiverr (fournis par Ousseina), puis décommenter ce bloc.
+  <div class="platforms reveal">
+    <a href="TODO_URL_UPWORK" class="btn btn-secondary" target="_blank" rel="noopener">Mon profil Upwork<span class="visually-hidden"> (nouvel onglet)</span></a>
+    <a href="TODO_URL_FIVERR" class="btn btn-secondary" target="_blank" rel="noopener">Mon profil Fiverr<span class="visually-hidden"> (nouvel onglet)</span></a>
+  </div>
+  -->
+</section>
+
+<!-- PROJETS -->
+<section class="section" id="projets" aria-labelledby="projets-title">
+  <div class="sec-head reveal">
+    <div>
+      <span class="sec-kicker">Projets</span>
+      <h2 class="sec-title" id="projets-title">Réalisations récentes</h2>
+    </div>
+    <p class="sec-intro">Plateformes SaaS, outils métier et applications mobiles conçus et développés en entreprise ou en freelance.</p>
+  </div>
+  <!-- TODO: liens de démo des autres projets à ajouter (URL à fournir par Ousseina). Captures à ajouter pour les projets sans image
+       (format : <div class="project-shot"><img src="img/xxx.webp" ...></div> au début de l'article). -->
+  <div class="grid grid-2 grid-3 bento">
+    <article class="card project span-2 reveal">
+      <div class="project-shot">
+        <img src="img/iconcompro.webp" width="1200" height="573" loading="lazy" decoding="async"
+             alt="Page d'accueil d'IConcomPro présentant la plateforme de campagnes de communication">
       </div>
-      <div class="stat-row">
-        <div class="stat-label">Localisation</div>
-        <div class="stat-value">Niamey, Niger</div>
+      <div class="project-body">
+        <span class="label">SaaS · iContinuum</span>
+        <h3>IConcomPro</h3>
+        <p>Plateforme SaaS de campagnes de communication par SMS et messages vocaux, avec accès multi-rôles, gestion des contacts et groupes, achat de crédits et tableau de bord en temps réel.</p>
+        <ul class="tags" aria-label="Technologies"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Bootstrap</li><li>ApexCharts</li></ul>
+        <a href="https://iconcompro.com/" class="project-link" target="_blank" rel="noopener">Voir le site iconcompro.com<span class="visually-hidden"> (nouvel onglet)</span></a>
       </div>
-      <div class="stat-row">
-        <div class="stat-label">Objectif</div>
-        <div class="stat-value" style="font-size:15px;">Opportunités <span class="highlight">Canada</span></div>
+    </article>
+
+    <article class="card project reveal">
+      <div class="project-body">
+        <span class="label">SaaS · iContinuum</span>
+        <h3>SecureControl</h3>
+        <p>Plateforme de gestion pour sociétés de sécurité privée : suivi des agents en temps réel (GPS, RFID, QR codes), rapports d'incidents, main courante numérique, portail client et facturation des abonnements.</p>
+        <ul class="tags" aria-label="Technologies"><li>Laravel</li><li>React Native</li><li>Expo</li></ul>
       </div>
-      <div class="stat-row">
-        <div class="stat-label">Expérience</div>
-        <div class="stat-value"><span class="highlight">3+</span> ans</div>
+    </article>
+
+    <article class="card project reveal">
+      <div class="project-body">
+        <span class="label">Mobile · iContinuum</span>
+        <h3>Application de paiement mobile</h3>
+        <p>Application mobile de paiement développée au sein de l'équipe technique d'iContinuum.</p>
+        <ul class="tags" aria-label="Technologies"><li>React Native</li><li>Expo</li></ul>
       </div>
-      <div class="stat-row">
-        <div class="stat-label">Processus automatisés</div>
-        <div class="stat-value"><span class="highlight">12</span> chez IMAN</div>
+    </article>
+
+    <article class="card project span-2 reveal">
+      <div class="project-shot">
+        <img src="img/gpon.webp" width="1200" height="549" loading="lazy" decoding="async" style="object-position:62% 45%"
+             alt="Carte du réseau GPON affichant les équipements, leurs liaisons et l'état d'un splitter">
       </div>
+      <div class="project-body">
+        <span class="label">Freelance</span>
+        <h3>Gestion de réseau GPON</h3>
+        <p>Application de gestion de réseau fibre optique avec cartographie des équipements, gestion des ports et interface glisser-déposer.</p>
+        <ul class="tags" aria-label="Technologies"><li>FastAPI</li><li>SQLAlchemy</li><li>React</li><li>Ant Design</li></ul>
+      </div>
+    </article>
+
+    <article class="card project reveal">
+      <div class="project-body">
+        <span class="label">Freelance</span>
+        <h3>Gestion de stock</h3>
+        <p>Application de gestion des produits, du stock, des ventes, des clients et des fournisseurs, avec historique et rapports de ventes.</p>
+        <ul class="tags" aria-label="Technologies"><li>Laravel</li><li>PHP</li><li>MySQL</li><li>Blade</li><li>Bootstrap</li></ul>
+        <a href="https://osseina.github.io/poisonnerie/#/login" class="project-link" target="_blank" rel="noopener">Voir l'application en ligne<span class="visually-hidden"> (nouvel onglet)</span></a>
+        <p class="project-note">Accès réservé aux comptes utilisateurs : page de connexion uniquement.</p>
+      </div>
+    </article>
+
+    <article class="card project reveal">
+      <div class="project-body">
+        <span class="label">Projet personnel · En cours</span>
+        <h3>Alfari</h3>
+        <p>Plateforme agritech bilingue haoussa/zarma : météo, prix du marché, conseils aux agriculteurs et mise en relation avec les acheteurs.</p>
+        <ul class="tags" aria-label="Technologies"><li>FastAPI</li><li>React</li><li>React Native</li></ul>
+      </div>
+    </article>
+
+    <div class="card project-cta reveal">
+      <h3>Votre projet ici ?</h3>
+      <p>Une application à créer ou un bug à corriger : décrivez-moi votre besoin.</p>
+      <a href="#contact" class="btn btn-primary">Me contacter</a>
     </div>
   </div>
 </section>
 
-<div class="divider"></div>
+<!-- EXPERIENCE -->
+<section class="section" id="experience" aria-labelledby="experience-title">
+  <div class="sec-head reveal">
+    <div>
+      <span class="sec-kicker">Expérience</span>
+      <h2 class="sec-title" id="experience-title">Parcours professionnel</h2>
+    </div>
+  </div>
+
+  <ol class="timeline">
+    <li class="tl-item reveal">
+      <div class="tl-meta">
+        <p class="tl-date">Mars 2025 — aujourd'hui</p>
+        <p class="tl-note">Stages, puis développeuse depuis avril 2026</p>
+      </div>
+      <div>
+        <h3 class="tl-role">Développeuse Full Stack &amp; Mobile</h3>
+        <p class="tl-company">iContinuum Services &amp; Technologies · Niamey</p>
+        <ul class="tl-tasks">
+          <li>Conception et développement d'<strong>IConcomPro</strong>, plateforme SaaS de campagnes de communication multicanal (SMS, voix).</li>
+          <li>Développement de <strong>SecureControl</strong>, plateforme SaaS pour sociétés de sécurité privée (application web Laravel, application mobile React Native/Expo en cours).</li>
+          <li>Développement d'une application de paiement mobile avec React Native et Expo.</li>
+          <li>Rédaction de la documentation technique d'IConcomPro.</li>
+          <li>Refactorisation et maintenance de modules existants au sein d'une équipe Agile (sprints hebdomadaires).</li>
+        </ul>
+      </div>
+    </li>
+
+    <li class="tl-item reveal">
+      <div class="tl-meta">
+        <p class="tl-date">Août 2022 — Septembre 2023</p>
+      </div>
+      <div>
+        <h3 class="tl-role">Cheffe de Service Solutions Numériques &amp; Développeuse Full Stack</h3>
+        <p class="tl-company">IMAN Agency · Niamey</p>
+        <ul class="tl-tasks">
+          <li>Direction d'une équipe de cinq développeurs et pilotage des projets numériques de l'agence.</li>
+          <li>Livraison d'<strong>e-IMAN</strong>, plateforme interne automatisant 12 processus métier et réduisant le temps de traitement de 60 %, de la conception (Laravel/Angular) au déploiement et à la formation.</li>
+          <li>Développement et maintenance de solutions web avec Laravel et PHP.</li>
+          <li>Réalisation du site institutionnel de l'agence sur WordPress, responsive et optimisé pour le référencement.</li>
+          <li>Administration du réseau Windows Server 2012 et gestion du matériel informatique.</li>
+        </ul>
+      </div>
+    </li>
+  </ol>
+</section>
 
 <!-- COMPETENCES -->
-<div class="section-wrap" id="competences">
+<section class="section" id="competences" aria-labelledby="competences-title">
   <div class="sec-head reveal">
-    <span class="sec-num">01</span>
-    <h2 class="sec-title">Compétences</h2>
-    <div class="sec-rule"></div>
+    <div>
+      <span class="sec-kicker">Compétences</span>
+      <h2 class="sec-title" id="competences-title">Technologies et langues</h2>
+    </div>
   </div>
-  <div class="skills-grid">
+  <div class="grid grid-2 grid-3">
     <div class="sk-card reveal">
-      <div class="sk-cat">Backend</div>
-      <div class="sk-tags">
-        <span class="tag">Laravel</span>
-        <span class="tag">PHP</span>
-        <span class="tag">Symfony</span>
-        <span class="tag">FastAPI</span>
-        <span class="tag">Java / Spring</span>
-        <span class="tag">Dart</span>
-      </div>
+      <h3>Backend</h3>
+      <ul class="tags"><li>Laravel</li><li>Symfony</li><li>PHP</li><li>FastAPI</li><li>Java / Spring</li><li>API REST</li></ul>
     </div>
     <div class="sk-card reveal">
-      <div class="sk-cat">Frontend & Mobile</div>
-      <div class="sk-tags">
-        <span class="tag">React JS</span>
-        <span class="tag">React Native</span>
-        <span class="tag">Angular</span>
-        <span class="tag">Flutter</span>
-        <span class="tag">Bootstrap</span>
-        <span class="tag">HTML5 / CSS3</span>
-      </div>
+      <h3>Frontend</h3>
+      <ul class="tags"><li>React</li><li>Angular</li><li>TypeScript</li><li>JavaScript</li><li>HTML / CSS</li><li>Bootstrap</li></ul>
     </div>
     <div class="sk-card reveal">
-      <div class="sk-cat">Outils & Méthodes</div>
-      <div class="sk-tags">
-        <span class="tag">MySQL / PostgreSQL</span>
-        <span class="tag">Docker</span>
-        <span class="tag">Git / GitHub</span>
-        <span class="tag">Agile / Scrum</span>
-        <span class="tag">Team Management</span>
-      </div>
+      <h3>Mobile</h3>
+      <ul class="tags"><li>React Native</li><li>Expo</li><li>Flutter (Dart)</li></ul>
+    </div>
+    <div class="sk-card reveal">
+      <h3>Bases de données</h3>
+      <ul class="tags"><li>MySQL</li><li>PostgreSQL</li><li>Oracle</li></ul>
+    </div>
+    <div class="sk-card reveal">
+      <h3>Outils et méthodes</h3>
+      <ul class="tags"><li>Git / GitHub</li><li>Docker</li><li>WordPress</li><li>Agile</li><li>UML</li><li>Merise</li></ul>
     </div>
   </div>
 
-  <!-- Langues -->
-  <div class="lang-strip" style="margin-top:36px;">
-    <div class="lang-pill reveal">
-      <div class="lang-emoji">🇫🇷</div>
-      <div class="lang-info">
-        <div class="lang-name">Français</div>
-        <div class="lang-lvl">Courant</div>
-      </div>
-    </div>
-    <div class="lang-pill reveal">
-      <div class="lang-emoji">🇬🇧</div>
-      <div class="lang-info">
-        <div class="lang-name">Anglais</div>
-        <div class="lang-lvl">Professionnel</div>
-      </div>
-    </div>
-    <div class="lang-pill reveal">
-      <div class="lang-emoji">🇳🇪</div>
-      <div class="lang-info">
-        <div class="lang-name">Haoussa</div>
-        <div class="lang-lvl">Natif</div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="divider"></div>
-
-<!-- EXPERIENCE -->
-<div class="section-wrap" id="experience">
-  <div class="sec-head reveal">
-    <span class="sec-num">02</span>
-    <h2 class="sec-title">Expérience</h2>
-    <div class="sec-rule"></div>
-  </div>
-
-  <div class="timeline">
-    <!-- iContinuum poste actuel -->
-    <div class="tl-item reveal">
-      <div class="tl-head">
-        <div class="tl-role">Développeuse Full Stack & Mobile</div>
-        <div class="tl-date">Avril 2026 — Présent</div>
-      </div>
-      <div class="tl-company">iContinuum Services & Technologies · Niamey, Niger</div>
-      <ul class="tl-tasks">
-        <li>Développement et test de bout en bout de <strong style="color:var(--text)">MySAA</strong>, plateforme mobile money / banque d'agence (React Native + PHP/Symfony)</li>
-        <li>Mise en place d'outils de réinitialisation de base de données, provisionnement des comptes admin, et système d'empreinte d'appareil pour la sécurité des connexions</li>
-        <li>Rédaction de documentation technique professionnelle pour IConcomPro</li>
-        <li>Collaboration au sein d'une équipe technique Agile — sprints, revues de code</li>
-      </ul>
-    </div>
-
-    <!-- iContinuum Stage pro -->
-    <div class="tl-item reveal">
-      <div class="tl-head">
-        <div class="tl-role">Développeuse Full Stack & Mobile (Stage professionnel)</div>
-        <div class="tl-date">Octobre 2025 — Mars 2026</div>
-      </div>
-      <div class="tl-company">iContinuum Services & Technologies · Niamey, Niger</div>
-      <ul class="tl-tasks">
-        <li>Développement de <strong style="color:var(--text)">SecureControl</strong> — plateforme web & mobile pour sociétés de sécurité privée (backend PHP, frontend React, mobile React Native)</li>
-        <li>Suivi des rondes agents (scan de tags/sites), déclaration d'incidents, affectation des agents et sites</li>
-        <li>Gestion du stock d'équipements de sécurité</li>
-      </ul>
-    </div>
-
-    <!-- iContinuum Stage académique -->
-    <div class="tl-item reveal">
-      <div class="tl-head">
-        <div class="tl-role">Développeuse Full Stack (Stage académique)</div>
-        <div class="tl-date">Mars 2025 — Septembre 2025</div>
-      </div>
-      <div class="tl-company">iContinuum Services & Technologies · Niamey, Niger</div>
-      <ul class="tl-tasks">
-        <li>Conception et développement d'<strong style="color:var(--text)">IConcomPro</strong> (anciennement BroadSMS+) depuis zéro — plateforme de gestion de campagnes de communication multicanal (SMS, vocal, WhatsApp, e-mail)</li>
-        <li>Gestion des campagnes, contacts/groupes, provisionnement de clés API et gestion des abonnements (Laravel/PHP)</li>
-        <li>Participation aux sprints Agile hebdomadaires et revues de code</li>
-      </ul>
-    </div>
-
-    <!-- IMAN -->
-    <div class="tl-item reveal">
-      <div class="tl-head">
-        <div class="tl-role">Responsable Solutions Digitales</div>
-        <div class="tl-date">Août 2022 — Sept. 2023</div>
-      </div>
-      <div class="tl-company">IMAN Agency · Niamey, Niger</div>
-      <ul class="tl-tasks">
-        <li>Direction d'une équipe de 5 développeurs sur l'ensemble du cycle logiciel</li>
-        <li>Administration réseau sur Windows Server 2012 & gestion du parc informatique</li>
-        <li>Contribution à la stratégie digitale et communication en ligne de l'agence</li>
-        <li>Développement d'<strong style="color:var(--text)">e-IMAN</strong> — workflow interne Laravel/Angular automatisant 12 processus, −60% de temps de traitement</li>
-      </ul>
-    </div>
-  </div>
-</div>
-
-<div class="divider"></div>
-
-<!-- PROJETS -->
-<div class="section-wrap" id="projets">
-  <div class="sec-head reveal">
-    <span class="sec-num">03</span>
-    <h2 class="sec-title">Projets</h2>
-    <div class="sec-rule"></div>
-  </div>
-  <div class="proj-grid">
-
-    <!-- SecureControl -->
-    <div class="proj-card reveal">
-      <div class="proj-badge badge-team">🤝 Équipe · iContinuum</div>
-      <div class="proj-name">SecureControl</div>
-      <div class="proj-desc">Plateforme web & mobile destinée aux sociétés de sécurité pour digitaliser entièrement la gestion de leurs opérations.</div>
-      <div class="proj-tech">
-        <span>PHP</span><span>React JS</span><span>React Native</span>
-        <span>MySQL</span>
-      </div>
-      <ul class="proj-features">
-        <li>Gestion des rondes agents (scan tags/sites)</li>
-        <li>Déclaration et suivi d'incidents en temps réel</li>
-        <li>Gestion des visiteurs & sites clients</li>
-        <li>Gestion du stock d'équipements</li>
-      </ul>
-    </div>
-
-    <!-- IConcomPro / BroadSMS+ -->
-    <div class="proj-card reveal">
-      <div class="proj-badge badge-saas">⚡ SaaS · Stage iContinuum</div>
-      <div class="proj-name">IConcomPro (ex-BroadSMS+)</div>
-      <div class="proj-desc">Plateforme de communication multicanal (SMS, vocal, WhatsApp, e-mail) avec gestion multi-rôles et campagnes.</div>
-      <div class="proj-tech">
-        <span>Laravel</span><span>PHP</span><span>MySQL</span><span>API SMS</span>
-      </div>
-      <ul class="proj-features">
-        <li>Gestion multi-rôles (admin, gestionnaire, utilisateur)</li>
-        <li>Création & planification de campagnes</li>
-        <li>Gestion des contacts et groupes</li>
-        <li>Provisionnement de clés API</li>
-      </ul>
-    </div>
-
-    <!-- MySAA -->
-    <div class="proj-card reveal">
-      <div class="proj-badge badge-team">🤝 Équipe · iContinuum</div>
-      <div class="proj-name">MySAA</div>
-      <div class="proj-desc">Plateforme mobile money / banque d'agence — projet actuel, développement et tests de bout en bout.</div>
-      <div class="proj-tech">
-        <span>React Native</span><span>PHP</span><span>Symfony</span>
-      </div>
-      <ul class="proj-features">
-        <li>Empreinte d'appareil pour connexion à appareil unique</li>
-        <li>Outils de réinitialisation de base de données</li>
-        <li>Provisionnement des comptes admin</li>
-      </ul>
-    </div>
-
-    <!-- Alfari -->
-    <div class="proj-card reveal">
-      <div class="proj-badge badge-freelance">💼 Projet personnel</div>
-      <div class="proj-name">Alfari</div>
-      <div class="proj-desc">Plateforme agritech bilingue (haoussa/zarma) pour les agriculteurs : météo, prix du marché, conseils, mise en relation avec des acheteurs.</div>
-      <div class="proj-tech">
-        <span>FastAPI</span><span>React JS</span><span>React Native</span>
-      </div>
-      <ul class="proj-features">
-        <li>Infos météo et prix du marché</li>
-        <li>Conseils engrais, semences, conservation</li>
-        <li>Marketplace agriculteurs-acheteurs</li>
-        <li>Web ~90% complété, mobile à venir</li>
-      </ul>
-    </div>
-
-    <!-- GPON -->
-    <div class="proj-card reveal">
-      <div class="proj-badge badge-freelance">💼 Freelance</div>
-      <div class="proj-name">Gestion de réseau GPON</div>
-      <div class="proj-desc">Application de gestion de réseau fibre optique (GPON) avec cartographie topologique des équipements.</div>
-      <div class="proj-tech">
-        <span>FastAPI</span><span>SQLAlchemy</span><span>React</span><span>Ant Design</span>
-      </div>
-      <ul class="proj-features">
-        <li>Cartographie topologique des équipements</li>
-        <li>Gestion des ports</li>
-        <li>Interface glisser-déposer façon GNS3</li>
-      </ul>
-    </div>
-
-    <!-- Grema Stock -->
-    <div class="proj-card reveal">
-      <div class="proj-badge badge-freelance">💼 Freelance</div>
-      <div class="proj-name">Grema Stock</div>
-      <div class="proj-desc">Application de gestion de stock sur mesure pour la Poissonnerie Grema (Niamey), suivi des entrées/sorties et alertes de rupture.</div>
-      <div class="proj-tech">
-        <span>Bootstrap</span><span>MySQL</span><span>PHP</span>
-      </div>
-      <ul class="proj-features">
-        <li>Gestion des produits & catégories</li>
-        <li>Suivi des entrées / sorties de stock</li>
-        <li>Alertes automatiques de rupture</li>
-        <li>Rapports & historique des mouvements</li>
-      </ul>
-    </div>
-
-  </div>
-</div>
+  <h3 class="sub-title reveal">Langues</h3>
+  <ul class="langs reveal">
+    <li><span class="lang-name">Français</span><span class="lang-lvl">Courant (TCF Canada C1)</span></li>
+    <li><span class="lang-name">Anglais</span><span class="lang-lvl">Intermédiaire</span></li>
+    <li><span class="lang-name">Haoussa</span><span class="lang-lvl">Langue maternelle</span></li>
+    <li><span class="lang-name">Zarma</span><span class="lang-lvl">Langue maternelle</span></li>
+  </ul>
+</section>
 
 <!-- FORMATION -->
-<div class="section-wrap" id="formation">
+<section class="section" id="formation" aria-labelledby="formation-title">
   <div class="sec-head reveal">
-    <span class="sec-num">04</span>
-    <h2 class="sec-title">Formation</h2>
-    <div class="sec-rule"></div>
-  </div>
-  <div class="edu-list">
-    <div class="edu-card reveal">
-      <div>
-        <div class="edu-deg">Ingénierie Informatique</div>
-        <div class="edu-school">École Supérieure des Communications Électroniques et de la Poste · Niamey</div>
-      </div>
-      <div class="edu-yr">2021 – 2023</div>
-    </div>
-    <div class="edu-card reveal">
-      <div>
-        <div class="edu-deg">Classe Préparatoire Intégrée (attestation de réussite)</div>
-        <div class="edu-school">École Supérieure des Télécommunications · Niamey</div>
-      </div>
-      <div class="edu-yr">2018 – 2020</div>
-    </div>
-    <div class="edu-card reveal">
-      <div>
-        <div class="edu-deg">Baccalauréat Scientifique</div>
-        <div class="edu-school">Niamey, Niger</div>
-      </div>
-      <div class="edu-yr">2017 – 2018</div>
+    <div>
+      <span class="sec-kicker">Formation</span>
+      <h2 class="sec-title" id="formation-title">Diplômes</h2>
     </div>
   </div>
-</div>
-
-<div class="divider"></div>
+  <ul class="edu-list">
+    <li class="edu-card reveal">
+      <div>
+        <h3 class="edu-deg">Diplôme d'ingénieur en Génie logiciel</h3>
+        <p class="edu-school">École Supérieure des Communications Électroniques et de la Poste (ESCEP, ex-EST) · Niamey · Diplôme délivré en 2026</p>
+      </div>
+      <p class="edu-yr">2020 – 2023</p>
+    </li>
+    <li class="edu-card reveal">
+      <div>
+        <h3 class="edu-deg">Classes préparatoires intégrées</h3>
+        <p class="edu-school">École Supérieure des Télécommunications (EST) · Niamey</p>
+      </div>
+      <p class="edu-yr">2018 – 2020</p>
+    </li>
+    <li class="edu-card reveal">
+      <div>
+        <h3 class="edu-deg">Baccalauréat scientifique</h3>
+        <p class="edu-school">Niamey, Niger</p>
+      </div>
+      <p class="edu-yr">2017 – 2018</p>
+    </li>
+  </ul>
+</section>
 
 <!-- CONTACT -->
-<div class="section-wrap" id="contact">
-  <div class="sec-head reveal">
-    <span class="sec-num">05</span>
-    <h2 class="sec-title">Contact</h2>
-    <div class="sec-rule"></div>
-  </div>
-  <div class="contact-wrap">
+<section class="section" id="contact" aria-labelledby="contact-title">
+  <div class="contact-panel reveal">
     <div>
-      <p class="contact-intro reveal">
-        Disponible pour des opportunités au <strong>Canada</strong> et en télétravail international. 
-        Ouvert aux postes de développeur Full Stack, Mobile ou Digital Solutions Manager 
-        dans des environnements innovants.
+      <span class="sec-kicker">Contact</span>
+      <h2 class="contact-title" id="contact-title">Travaillons ensemble</h2>
+      <p class="contact-intro">
+        Un projet à réaliser, un bug à corriger ou un poste à pourvoir ? Écrivez-moi par e-mail
+        ou sur LinkedIn.
       </p>
-      <div class="clinks">
-        <a href="mailto:assoumanesaley@gmail.com" class="clink reveal">
-          <div class="clink-icon">✉</div>
-          assoumanesaley@gmail.com
-        </a>
-        <a href="tel:+22788028965" class="clink reveal">
-          <div class="clink-icon">☎</div>
-          +227 88 02 89 65
-        </a>
-        <a href="https://linkedin.com/in/ousseina-assoumane-saley-273b36247" target="_blank" class="clink reveal">
-          <div class="clink-icon">in</div>
-          LinkedIn — Ousseina Assoumane Saley
-        </a>
-        <a href="cv_ousseina_-_EN1.pdf" download class="clink reveal" style="border-color:var(--gold-bdr);background:var(--gold-dim);">
-          <div class="clink-icon" style="background:rgba(201,168,76,.25);">⬇</div>
-          <span style="color:var(--gold-lt);font-weight:600;">Télécharger mon CV (PDF)</span>
-        </a>
+      <div class="btn-row">
+        <a href="mailto:assoumanesaleyo@gmail.com" class="btn btn-primary">M'écrire un e-mail</a>
+        <a href="https://www.linkedin.com/in/ousseina-assoumane-saley-273b36247" class="btn btn-secondary" target="_blank" rel="noopener">Me contacter sur LinkedIn<span class="visually-hidden"> (nouvel onglet)</span></a>
       </div>
+      <dl class="avail">
+        <div><dt>Statut</dt><dd>Disponible immédiatement</dd></div>
+        <div><dt>Modalités</dt><dd>Freelance, télétravail, CDI</dd></div>
+        <div><dt>Fuseau horaire</dt><dd>Niamey, UTC+1</dd></div>
+        <div><dt>Langues de travail</dt><dd>Français, anglais</dd></div>
+      </dl>
     </div>
 
-    <div class="quote-card reveal">
-      <div class="quote-text">
-        "Je construis des solutions qui font la différence — du backend robuste aux interfaces 
-        mobiles fluides, avec rigueur et passion."
-      </div>
-      <div class="quote-author">Ousseina Assoumane Saley</div>
-      <div class="quote-sub">Full Stack & Mobile Developer · Niamey, Niger</div>
-      <div class="open-badge">
-        <div class="open-dot"></div>
-        Disponible pour recrutement
-      </div>
-    </div>
+    <ul class="clinks">
+      <li>
+        <a href="mailto:assoumanesaleyo@gmail.com" class="clink">
+          <span class="clink-label">E-mail</span>
+          <span class="clink-value">assoumanesaleyo@gmail.com</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.linkedin.com/in/ousseina-assoumane-saley-273b36247" class="clink" target="_blank" rel="noopener">
+          <span class="clink-label">LinkedIn</span>
+          <span class="clink-value">Ousseina Assoumane Saley<span class="visually-hidden"> (nouvel onglet)</span></span>
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/Osseina" class="clink" target="_blank" rel="noopener">
+          <span class="clink-label">GitHub</span>
+          <span class="clink-value">github.com/Osseina<span class="visually-hidden"> (nouvel onglet)</span></span>
+        </a>
+      </li>
+      <li>
+        <a href="cv_ousseina_fr.pdf" download class="clink">
+          <span class="clink-label">CV</span>
+          <span class="clink-value">Télécharger (PDF, 64 Ko)</span>
+        </a>
+      </li>
+    </ul>
   </div>
-</div>
+</section>
 
-<!-- FOOTER -->
+</main>
+
 <footer>
-  <div class="ft-text">© 2026 <span>Ousseina Assoumane Saley</span> — Tous droits réservés</div>
-  <div class="ft-logo">O.A</div>
-  <div class="ft-text">Niamey, Niger · <span>Canada 🍁</span></div>
+  <p>© 2026 Ousseina Assoumane Saley · Niamey, Niger</p>
+  <p><a href="#top">Retour en haut</a></p>
 </footer>
 
 <script>
-// Scroll bar
-window.addEventListener('scroll',()=>{
-  const t=document.documentElement.scrollHeight-window.innerHeight;
-  document.getElementById('sb').style.width=(window.scrollY/t*100)+'%';
-});
-
-// Reveal on scroll
-const obs=new IntersectionObserver(entries=>{
-  entries.forEach(e=>{
-    if(e.isIntersecting) e.target.classList.add('visible');
+(function(){
+  var toggle=document.querySelector('.nav-toggle');
+  var menu=document.getElementById('menu');
+  function setOpen(open){
+    menu.classList.toggle('open',open);
+    toggle.setAttribute('aria-expanded',String(open));
+    toggle.textContent=open?'Fermer':'Menu';
+  }
+  toggle.addEventListener('click',function(){setOpen(toggle.getAttribute('aria-expanded')!=='true');});
+  menu.addEventListener('click',function(e){if(e.target.closest('a'))setOpen(false);});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){setOpen(false);toggle.focus();}
   });
-},{threshold:0.1});
-document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+  var items=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){
+    items.forEach(function(el){el.classList.add('visible');});
+    return;
+  }
+  var obs=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target);}
+    });
+  },{threshold:0.1});
+  items.forEach(function(el){obs.observe(el);});
+})();
 </script>
 </body>
 </html>
